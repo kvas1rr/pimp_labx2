@@ -2,4 +2,6 @@
 
 Ce fichier a été édité sur GitHub.
 
+Et maintenant en local
+
 ## Pourquoi Git ?
